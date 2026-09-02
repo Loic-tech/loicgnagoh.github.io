@@ -205,9 +205,9 @@ h2.title{font-family:'Space Grotesk';font-size:clamp(2rem,5vw,3.1rem);font-weigh
 .tag:hover{color:var(--text);border-color:var(--accent);transform:translateY(-2px)}
 
 /* projects */
-.proj-grid{display:grid;gap:24px}
+.proj-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
 .proj-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:24px;overflow:hidden;backdrop-filter:blur(12px);transition:.4s}
-.proj-card.featured{display:grid;grid-template-columns:1.15fr .85fr}
+.proj-card.featured{display:grid;grid-template-columns:1.15fr .85fr;grid-column:1/-1}
 .proj-card:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:var(--shadow)}
 .proj-glow{position:absolute;top:-30%;left:-10%;width:300px;height:300px;border-radius:50%;background:var(--accent3);filter:blur(90px);opacity:.22;pointer-events:none;transition:.5s}
 .proj-card:hover .proj-glow{opacity:.4}
@@ -238,6 +238,15 @@ h2.title{font-family:'Space Grotesk';font-size:clamp(2rem,5vw,3.1rem);font-weigh
 .bs-row{display:flex;gap:9px;width:100%;margin-top:6px}
 .bs-card{flex:1;height:46px;border-radius:9px;background:var(--surface-strong);border:1px solid var(--border)}
 @media(max-width:760px){.proj-card.featured{grid-template-columns:1fr}.proj-visual{border-left:none;border-top:1px solid var(--border)}}
+.proj-card.compact .proj-body{padding:24px}
+.proj-card.compact .proj-glow{width:220px;height:220px;filter:blur(70px)}
+.proj-card.compact .proj-kind{font-size:.68rem;padding:5px 10px}
+.proj-card.compact .proj-title{font-size:1.28rem;margin-bottom:8px}
+.proj-card.compact .proj-desc{font-size:.86rem;line-height:1.5;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.proj-card.compact .proj-feat{flex-direction:row;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.proj-card.compact .proj-feat span{font-size:.72rem;color:var(--text-soft);background:var(--surface-strong);border:1px solid var(--border);padding:5px 10px;border-radius:99px}
+.proj-card.compact .tags{margin-bottom:4px}
+.proj-card.compact .proj-link{margin-top:16px;padding:9px 16px;font-size:.82rem;gap:7px}
 
 /* skills */
 .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
@@ -458,6 +467,86 @@ footer b{color:var(--text-soft)}
             <div class="bs-row"><div class="bs-card"></div><div class="bs-card"></div><div class="bs-card"></div></div>
           </div>
         </div>
+      </div>
+    </article>
+    <article class="proj-card compact reveal d1">
+      <div class="proj-glow"></div>
+      <div class="proj-body">
+        <div class="proj-top">
+          <span class="proj-kind" data-en="🗂️ Web app · Productivity">🗂️ Application web · Productivité</span>
+          <span class="proj-status"><span class="status-dot"></span><span data-en="Online">En ligne</span></span>
+        </div>
+        <h3 class="proj-title">Baara Day</h3>
+        <p class="proj-desc" data-en="Team task management web app, designed to organize, assign and track day-to-day collaborative work with ease.">Application web de gestion des tâches d'équipe, conçue pour organiser, répartir et suivre facilement le travail collaboratif au quotidien.</p>
+        <div class="proj-feat">
+          <span data-en="👥 Task assignment">👥 Répartition des tâches</span>
+          <span data-en="📊 Progress tracking">📊 Suivi de l'avancement</span>
+          <span data-en="📱 Responsive interface">📱 Interface responsive</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Web App</span><span class="tag">Productivité</span><span class="tag">Collaboratif</span>
+        </div>
+        <a class="proj-link" href="https://baara-day.netlify.app" target="_blank" rel="noopener"><span data-en="View the site">Voir le site</span> <span class="arr">↗</span></a>
+      </div>
+    </article>
+    <article class="proj-card compact reveal d1">
+      <div class="proj-glow"></div>
+      <div class="proj-body">
+        <div class="proj-top">
+          <span class="proj-kind" data-en="🛍️ E-commerce · Wellness &amp; Beauty">🛍️ E-commerce · Bien-être & Beauté</span>
+          <span class="proj-status"><span class="status-dot"></span><span data-en="Online">En ligne</span></span>
+        </div>
+        <h3 class="proj-title">Rosa Slim</h3>
+        <p class="proj-desc" data-en="Online store dedicated to natural wellness and beauty: slimming supplements, detox teas, fat-burning capsules and beauty accessories, with 100% natural formulas made in certified labs.">Boutique en ligne dédiée au bien-être et à la beauté naturelle : compléments minceur, thés détox, gélules brûle-graisses et accessoires beauté, avec des formules 100% naturelles fabriquées en laboratoire certifié.</p>
+        <div class="proj-feat">
+          <span data-en="🌿 100% natural products">🌿 Produits 100% naturels</span>
+          <span data-en="📦 Multi-month kits with a free e-book">📦 Kits multi-mois avec e-book offert</span>
+          <span data-en="🚚 International shipping">🚚 Livraison internationale</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Shopify</span><span class="tag">E-commerce</span><span class="tag">Bien-être</span>
+        </div>
+        <a class="proj-link" href="https://rosaslim.com" target="_blank" rel="noopener"><span data-en="View the site">Voir le site</span> <span class="arr">↗</span></a>
+      </div>
+    </article>
+    <article class="proj-card compact reveal d1">
+      <div class="proj-glow"></div>
+      <div class="proj-body">
+        <div class="proj-top">
+          <span class="proj-kind" data-en="🎙️ Showcase site · Podcast studio">🎙️ Site vitrine · Studio podcast</span>
+          <span class="proj-status"><span class="status-dot"></span><span data-en="Online">En ligne</span></span>
+        </div>
+        <h3 class="proj-title">Sophos Studio — Podcast</h3>
+        <p class="proj-desc" data-en="Page for the podcast &amp; interview recording studios at Sophos Coworking in Abidjan: six equipped rooms, self-service rental or full turnkey production with multi-camera coverage and 4K export.">Page dédiée aux studios d'enregistrement podcast & interview du Sophos Coworking à Abidjan : six salles équipées, location libre ou prestation clé en main avec réalisation multi-caméra et export 4K.</p>
+        <div class="proj-feat">
+          <span data-en="🎬 6 equipped studios">🎬 6 studios équipés</span>
+          <span data-en="🎛️ Self-service or full-service rental">🎛️ Location libre ou clé en main</span>
+          <span data-en="🎞️ Multi-camera production &amp; 4K export">🎞️ Production multi-caméra & export 4K</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Site vitrine</span><span class="tag">Studio podcast</span><span class="tag">Abidjan</span>
+        </div>
+        <a class="proj-link" href="https://coworking.sophoscotedivoire.com/podcast" target="_blank" rel="noopener"><span data-en="View the site">Voir le site</span> <span class="arr">↗</span></a>
+      </div>
+    </article>
+    <article class="proj-card compact reveal d1">
+      <div class="proj-glow"></div>
+      <div class="proj-body">
+        <div class="proj-top">
+          <span class="proj-kind" data-en="🎉 Landing page · Event">🎉 Landing page · Événementiel</span>
+          <span class="proj-status"><span class="status-dot"></span><span data-en="Online">En ligne</span></span>
+        </div>
+        <h3 class="proj-title">Rosa Slim — Invitation</h3>
+        <p class="proj-desc" data-en="Private invitation site for the launch of Institut ROSASLIM in Abidjan, with an RSVP form and automatic email confirmation for guests.">Site d'invitation privée pour le lancement de l'Institut ROSASLIM à Abidjan, avec formulaire d'inscription et confirmation automatique par email pour les invités.</p>
+        <div class="proj-feat">
+          <span data-en="🎟️ RSVP form">🎟️ Formulaire d'inscription</span>
+          <span data-en="📩 Automatic email confirmation">📩 Confirmation automatique par email</span>
+          <span data-en="✨ Elegant, event-focused design">✨ Design élégant orienté événementiel</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Landing Page</span><span class="tag">Netlify</span><span class="tag">Événementiel</span>
+        </div>
+        <a class="proj-link" href="https://rosaslim-invitation.netlify.app" target="_blank" rel="noopener"><span data-en="View the site">Voir le site</span> <span class="arr">↗</span></a>
       </div>
     </article>
   </div>
